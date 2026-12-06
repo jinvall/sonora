@@ -1,0 +1,6 @@
+{
+  "name": "SONORA",
+  "description": "AI music transcription, live synchronized tabs, chromatic tuner, virtual instrument, and DAW/MIDI studio for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

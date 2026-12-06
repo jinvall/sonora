@@ -1,11 +1,16 @@
-<div align="center">
+# SONORA
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**AI Music Transcription, Live Synchronized Tabs, Precision Chromatic Tuner & Virtual Instrument Studio for Android**
 
-  <h1>Built with AI Studio</h2>
+## Building & Testing
+- Build APK: `gradle :app:assembleDebug`
+- Run all unit & Robolectric tests: `gradle testDebugUnitTest`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Modules
+- `:core-models` — Instrument definitions, tunings, tab notation, chords, lyrics, MIDI/DAW models
+- `:core-dsp` — YIN pitch detection, Cooley-Tukey FFT, BPM/onset tracker, chromagram chord recognition, DP fretboard tab mapper, audio-tab synchronizer
+- `:core-audio` — `AudioRecord` capture, `MediaCodec`/WAV file decoding, Karplus-Strong `AudioTrack` synthesis, WAV export
+- `:core-midi` — `MidiManager` USB/BT MIDI I/O, `.mid` SMF writer, `.musicxml` exporter, OSC/UDP DAW bridge
+- `:core-database` — Room persistence with migrations, repositories, DataStore settings, JSON backup/restore
+- `:core-ml` — Consent-gated Firebase AI Logic cloud assistant + on-device lyric synchronization
+- `:app` — Jetpack Compose Material 3 Expressive dark studio UI across 8 screens
